@@ -56,6 +56,22 @@ An exploration of sales performance across different regions and locations.
 
 ---
 
+## 📥 How to Access the Dashboard
+
+1. Download the `Sama Haitham.pbix` file from this repository.
+2. Open the file using Microsoft Power BI Desktop.
+3. Explore the four interactive dashboard pages.
+
+## 👩‍💻 Author
+
+**Sama Haitham**
+
+Data Analysis | Power BI | Python
+
+---
+
+⭐ If you find this project interesting, feel free to star this repository!
+
 **Developed using Microsoft Power BI**
 
 *Turning Data into Meaningful Business Insights.*
